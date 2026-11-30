@@ -16,6 +16,18 @@
   ],
   "episodes": [
     {
+      "id": "carmei_zion_gemara_beiyyun/עביד איניש דינא לנפשיה",
+      "hebrew_title": "06 עביד איניש דינא לנפשיה",
+      "english_title": "06 Executing Justice Independent of Beit Din",
+      "hebrew_sefer": "מסכת ברכות ",
+      "shiur_num": 0,
+      "length": "46:32",
+      "english_year": 2026,
+      "english_date": "2026-11-30",
+      "audio_url": "https://midrash-aggadah.s3.eu-north-1.amazonaws.com/carmei_zion_gemara_beiyyun/עביד איניש דינא לנפשיה.m4a",
+      "speaker": "דוב גרסון"
+    },
+    {
       "id": "carmei_zion_gemara_beiyyun/קריאת שמע על המיטה",
       "hebrew_title": "05 - קריאת שמע על המיטה",
       "english_title": "05 - Kriat Shema recited at bedtime",
