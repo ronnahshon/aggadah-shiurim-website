@@ -17,6 +17,18 @@
   ],
   "episodes": [
     {
+      "id": "carmei_zion_daf_yomi/recording_20261202_054701",
+      "hebrew_title": "ערכין טו",
+      "english_title": "Arachin 15",
+      "hebrew_sefer": "ערכין",
+      "shiur_num": 15,
+      "length": "33:08",
+      "english_year": 2026,
+      "english_date": "2026-12-02",
+      "audio_url": "https://midrash-aggadah.s3.eu-north-1.amazonaws.com/carmei_zion_daf_yomi/recording_20261202_054701.m4a",
+      "speaker": "זכריה ביננפלד"
+    },
+    {
       "id": "carmei_zion_daf_yomi/2026:12:01-Arachin_14",
       "hebrew_title": "ערכין יד",
       "english_title": "Arachin 14",
