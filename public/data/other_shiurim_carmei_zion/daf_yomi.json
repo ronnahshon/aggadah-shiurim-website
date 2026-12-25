@@ -17,6 +17,18 @@
   ],
   "episodes": [
     {
+      "id": "carmei_zion_daf_yomi/2026:12:25-Temurah_5",
+      "hebrew_title": "תמורה ה",
+      "english_title": "Temurah 5",
+      "hebrew_sefer": "תמורה",
+      "shiur_num": 5,
+      "length": "39:14",
+      "english_year": 2026,
+      "english_date": "2026-12-25",
+      "audio_url": "https://midrash-aggadah.s3.eu-north-1.amazonaws.com/carmei_zion_daf_yomi/2026:12:25-Temurah_5.m4a",
+      "speaker": "זכריה ביננפלד"
+    },
+    {
       "id": "carmei_zion_daf_yomi/2026:12:24-Temurah_4",
       "hebrew_title": "תמורה ד",
       "english_title": "Temurah 4",
