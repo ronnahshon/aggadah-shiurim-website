@@ -17,6 +17,19 @@
   ],
   "episodes": [
     {
+      "id": "carmei_zion_daf_yomi/recording_20261229_054645",
+      "hebrew_title": "תמורה ט",
+      "english_title": "Temurah 9",
+      "hebrew_sefer": "תמורה",
+      "shiur_num": 9,
+      "length": "32:39",
+      "english_year": 2026,
+      "english_date": "2026-12-29",
+      "audio_url": "https://midrash-aggadah.s3.eu-north-1.amazonaws.com/carmei_zion_daf_yomi/recording_20261229_054645.m4a",
+      "speaker": "זכריה ביננפלד",
+      "source_sheet_link": "https://midrash-aggadah.s3.eu-north-1.amazonaws.com/carmei_zion_daf_yomi-sources/recording_20261229_054645.jpg"
+    },
+    {
       "id": "carmei_zion_daf_yomi/2026:12:28-Temurah_8",
       "hebrew_title": "תמורה ח",
       "english_title": "Temurah 8",
