@@ -1301,8 +1301,49 @@
         "length": "37:34"
     },
     {
-        "id": "ein-yaakov-seder_nezikin-bava_kamma-1",
+        "id": "ein-yaakov-seder_nashim-kiddushin-9",
         "global_id": 33,
+        "shiur_num": 9,
+        "category": "ein_yaakov",
+        "sub_category": "seder_nashim",
+        "english_sefer": "kiddushin",
+        "english_title": "Kiddushin 32a - A king who forgoes his honor, his honor is not forgone",
+        "hebrew_sefer": "קידושין",
+        "hebrew_title": "קידושין לב. - מלך שמחל על כבודו אין כבודו מחול",
+        "source_sheet_link": "https://docs.google.com/document/d/10Hu7b-4gjKpjx8cGkMY_8K9PBSsG5ODbp4IW8vpsbOI/edit?usp=drive_link",
+        "audio_recording_link": "https://drive.google.com/file/d/1ld7oLR6Ux2YyAi-r6x9OAuGbVHVOsstt/view?usp=sharing",
+        "tags": [
+            "midrash",
+            "aggadah",
+            "ein_yaakov",
+            "seder_nashim",
+            "kiddushin",
+            "32a",
+            "king",
+            "forgoes",
+            "honor",
+            "not",
+            "forgone",
+            "קידושין",
+            "לב",
+            "מלך",
+            "שמחל",
+            "על",
+            "כבודו",
+            "אין",
+            "כבודו",
+            "מחול",
+            "מדרש",
+            "אגדה"
+        ],
+        "hebrew_year": "תשפ״ז",
+        "english_date": "2026-12-14",
+        "english_year": 2026,
+        "length": "40:27"
+    },
+    {
+        "id": "ein-yaakov-seder_nezikin-bava_kamma-1",
+        "global_id": 34,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1347,7 +1388,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-2",
-        "global_id": 34,
+        "global_id": 35,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1390,7 +1431,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-3",
-        "global_id": 35,
+        "global_id": 36,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1433,7 +1474,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-4",
-        "global_id": 36,
+        "global_id": 37,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1479,7 +1520,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-5",
-        "global_id": 37,
+        "global_id": 38,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1521,7 +1562,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-6",
-        "global_id": 38,
+        "global_id": 39,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1563,7 +1604,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-7",
-        "global_id": 39,
+        "global_id": 40,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1602,7 +1643,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-8",
-        "global_id": 40,
+        "global_id": 41,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1645,7 +1686,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-9",
-        "global_id": 41,
+        "global_id": 42,
         "shiur_num": 9,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1691,7 +1732,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-10",
-        "global_id": 42,
+        "global_id": 43,
         "shiur_num": 10,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1735,7 +1776,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-11",
-        "global_id": 43,
+        "global_id": 44,
         "shiur_num": 11,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1778,7 +1819,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-12",
-        "global_id": 44,
+        "global_id": 45,
         "shiur_num": 12,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1821,7 +1862,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_kamma-13",
-        "global_id": 45,
+        "global_id": 46,
         "shiur_num": 13,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1863,7 +1904,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-1",
-        "global_id": 46,
+        "global_id": 47,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1907,7 +1948,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-2",
-        "global_id": 47,
+        "global_id": 48,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1955,7 +1996,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-3",
-        "global_id": 48,
+        "global_id": 49,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -1994,7 +2035,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-4",
-        "global_id": 49,
+        "global_id": 50,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2038,7 +2079,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-5",
-        "global_id": 50,
+        "global_id": 51,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2081,7 +2122,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-6",
-        "global_id": 51,
+        "global_id": 52,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2124,7 +2165,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-7",
-        "global_id": 52,
+        "global_id": 53,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2164,7 +2205,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-8",
-        "global_id": 53,
+        "global_id": 54,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2210,7 +2251,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-9",
-        "global_id": 54,
+        "global_id": 55,
         "shiur_num": 9,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2249,7 +2290,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-10",
-        "global_id": 55,
+        "global_id": 56,
         "shiur_num": 10,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2290,7 +2331,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-11",
-        "global_id": 56,
+        "global_id": 57,
         "shiur_num": 11,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2333,7 +2374,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-12",
-        "global_id": 57,
+        "global_id": 58,
         "shiur_num": 12,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2375,7 +2416,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-13",
-        "global_id": 58,
+        "global_id": 59,
         "shiur_num": 13,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2420,7 +2461,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-14",
-        "global_id": 59,
+        "global_id": 60,
         "shiur_num": 14,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2469,7 +2510,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-15",
-        "global_id": 60,
+        "global_id": 61,
         "shiur_num": 15,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2512,7 +2553,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-16",
-        "global_id": 61,
+        "global_id": 62,
         "shiur_num": 16,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2552,7 +2593,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-17",
-        "global_id": 62,
+        "global_id": 63,
         "shiur_num": 17,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2594,7 +2635,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-18",
-        "global_id": 63,
+        "global_id": 64,
         "shiur_num": 18,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2634,7 +2675,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-19",
-        "global_id": 64,
+        "global_id": 65,
         "shiur_num": 19,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2681,7 +2722,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_metzia-20",
-        "global_id": 65,
+        "global_id": 66,
         "shiur_num": 20,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2725,7 +2766,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-1",
-        "global_id": 66,
+        "global_id": 67,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2769,7 +2810,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-2",
-        "global_id": 67,
+        "global_id": 68,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2808,7 +2849,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-3",
-        "global_id": 68,
+        "global_id": 69,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2849,7 +2890,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-4",
-        "global_id": 69,
+        "global_id": 70,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2893,7 +2934,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-5",
-        "global_id": 70,
+        "global_id": 71,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2939,7 +2980,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-6",
-        "global_id": 71,
+        "global_id": 72,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -2985,7 +3026,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-7",
-        "global_id": 72,
+        "global_id": 73,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3029,7 +3070,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-8",
-        "global_id": 73,
+        "global_id": 74,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3070,7 +3111,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-9",
-        "global_id": 74,
+        "global_id": 75,
         "shiur_num": 9,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3116,7 +3157,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-10",
-        "global_id": 75,
+        "global_id": 76,
         "shiur_num": 10,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3158,7 +3199,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-11",
-        "global_id": 76,
+        "global_id": 77,
         "shiur_num": 11,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3201,7 +3242,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-12",
-        "global_id": 77,
+        "global_id": 78,
         "shiur_num": 12,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3244,7 +3285,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-13",
-        "global_id": 78,
+        "global_id": 79,
         "shiur_num": 13,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3284,7 +3325,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-14",
-        "global_id": 79,
+        "global_id": 80,
         "shiur_num": 14,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3325,7 +3366,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-15",
-        "global_id": 80,
+        "global_id": 81,
         "shiur_num": 15,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3365,7 +3406,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-16",
-        "global_id": 81,
+        "global_id": 82,
         "shiur_num": 16,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3403,7 +3444,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-17",
-        "global_id": 82,
+        "global_id": 83,
         "shiur_num": 17,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3443,7 +3484,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-18",
-        "global_id": 83,
+        "global_id": 84,
         "shiur_num": 18,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3486,7 +3527,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-19",
-        "global_id": 84,
+        "global_id": 85,
         "shiur_num": 19,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3529,7 +3570,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-20",
-        "global_id": 85,
+        "global_id": 86,
         "shiur_num": 20,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3570,7 +3611,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-21",
-        "global_id": 86,
+        "global_id": 87,
         "shiur_num": 21,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3613,7 +3654,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-22",
-        "global_id": 87,
+        "global_id": 88,
         "shiur_num": 22,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3660,7 +3701,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-23",
-        "global_id": 88,
+        "global_id": 89,
         "shiur_num": 23,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3702,7 +3743,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-24",
-        "global_id": 89,
+        "global_id": 90,
         "shiur_num": 24,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3750,7 +3791,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-25",
-        "global_id": 90,
+        "global_id": 91,
         "shiur_num": 25,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3790,7 +3831,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-26",
-        "global_id": 91,
+        "global_id": 92,
         "shiur_num": 26,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3837,7 +3878,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-27",
-        "global_id": 92,
+        "global_id": 93,
         "shiur_num": 27,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3886,7 +3927,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-28",
-        "global_id": 93,
+        "global_id": 94,
         "shiur_num": 28,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3934,7 +3975,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-29",
-        "global_id": 94,
+        "global_id": 95,
         "shiur_num": 29,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -3972,7 +4013,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-30",
-        "global_id": 95,
+        "global_id": 96,
         "shiur_num": 30,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4013,7 +4054,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-31",
-        "global_id": 96,
+        "global_id": 97,
         "shiur_num": 31,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4058,7 +4099,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-32",
-        "global_id": 97,
+        "global_id": 98,
         "shiur_num": 32,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4096,7 +4137,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-33",
-        "global_id": 98,
+        "global_id": 99,
         "shiur_num": 33,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4140,7 +4181,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-34",
-        "global_id": 99,
+        "global_id": 100,
         "shiur_num": 34,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4181,7 +4222,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-35",
-        "global_id": 100,
+        "global_id": 101,
         "shiur_num": 35,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4226,7 +4267,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-bava_batra-36",
-        "global_id": 101,
+        "global_id": 102,
         "shiur_num": 36,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4265,7 +4306,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-1",
-        "global_id": 102,
+        "global_id": 103,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4304,7 +4345,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-2",
-        "global_id": 103,
+        "global_id": 104,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4348,7 +4389,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-3",
-        "global_id": 104,
+        "global_id": 105,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4388,7 +4429,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-4",
-        "global_id": 105,
+        "global_id": 106,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4428,7 +4469,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-5",
-        "global_id": 106,
+        "global_id": 107,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4463,7 +4504,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-6",
-        "global_id": 107,
+        "global_id": 108,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4502,7 +4543,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-7",
-        "global_id": 108,
+        "global_id": 109,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4549,7 +4590,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-makkot-8",
-        "global_id": 109,
+        "global_id": 110,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4588,7 +4629,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-shevuot-1",
-        "global_id": 110,
+        "global_id": 111,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4626,7 +4667,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-shevuot-2",
-        "global_id": 111,
+        "global_id": 112,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4668,7 +4709,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-shevuot-3",
-        "global_id": 112,
+        "global_id": 113,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4705,7 +4746,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-1",
-        "global_id": 113,
+        "global_id": 114,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4743,7 +4784,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-2",
-        "global_id": 114,
+        "global_id": 115,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4783,7 +4824,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-3",
-        "global_id": 115,
+        "global_id": 116,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4819,7 +4860,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-4",
-        "global_id": 116,
+        "global_id": 117,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4859,7 +4900,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-5",
-        "global_id": 117,
+        "global_id": 118,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4900,7 +4941,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-6",
-        "global_id": 118,
+        "global_id": 119,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4936,7 +4977,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-7",
-        "global_id": 119,
+        "global_id": 120,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -4972,7 +5013,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-8",
-        "global_id": 120,
+        "global_id": 121,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5010,7 +5051,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-9",
-        "global_id": 121,
+        "global_id": 122,
         "shiur_num": 9,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5053,7 +5094,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-10",
-        "global_id": 122,
+        "global_id": 123,
         "shiur_num": 10,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5093,7 +5134,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-11",
-        "global_id": 123,
+        "global_id": 124,
         "shiur_num": 11,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5136,7 +5177,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-12",
-        "global_id": 124,
+        "global_id": 125,
         "shiur_num": 12,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5183,7 +5224,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-13",
-        "global_id": 125,
+        "global_id": 126,
         "shiur_num": 13,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5223,7 +5264,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-14",
-        "global_id": 126,
+        "global_id": 127,
         "shiur_num": 14,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5259,7 +5300,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-15",
-        "global_id": 127,
+        "global_id": 128,
         "shiur_num": 15,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5300,7 +5341,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-avodah_zarah-16",
-        "global_id": 128,
+        "global_id": 129,
         "shiur_num": 16,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5345,7 +5386,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-horayot-1",
-        "global_id": 129,
+        "global_id": 130,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5386,7 +5427,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-horayot-2",
-        "global_id": 130,
+        "global_id": 131,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5431,7 +5472,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-horayot-3",
-        "global_id": 131,
+        "global_id": 132,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5472,7 +5513,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-horayot-4",
-        "global_id": 132,
+        "global_id": 133,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5509,7 +5550,7 @@
     },
     {
         "id": "ein-yaakov-seder_nezikin-horayot-5",
-        "global_id": 133,
+        "global_id": 134,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_nezikin",
@@ -5552,7 +5593,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-zevahim-1",
-        "global_id": 134,
+        "global_id": 135,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5589,7 +5630,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-zevahim-2",
-        "global_id": 135,
+        "global_id": 136,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5628,7 +5669,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-zevahim-3",
-        "global_id": 136,
+        "global_id": 137,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5666,7 +5707,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-zevahim-4",
-        "global_id": 137,
+        "global_id": 138,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5706,7 +5747,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-zevahim-5",
-        "global_id": 138,
+        "global_id": 139,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5745,7 +5786,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-1",
-        "global_id": 139,
+        "global_id": 140,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5784,7 +5825,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-2",
-        "global_id": 140,
+        "global_id": 141,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5823,7 +5864,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-3",
-        "global_id": 141,
+        "global_id": 142,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5862,7 +5903,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-4",
-        "global_id": 142,
+        "global_id": 143,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5898,7 +5939,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-5",
-        "global_id": 143,
+        "global_id": 144,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5942,7 +5983,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-6",
-        "global_id": 144,
+        "global_id": 145,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -5977,7 +6018,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-7",
-        "global_id": 145,
+        "global_id": 146,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6015,7 +6056,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-menahot-8",
-        "global_id": 146,
+        "global_id": 147,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6052,7 +6093,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-1",
-        "global_id": 147,
+        "global_id": 148,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6089,7 +6130,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-2",
-        "global_id": 148,
+        "global_id": 149,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6128,7 +6169,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-3",
-        "global_id": 149,
+        "global_id": 150,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6165,7 +6206,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-4",
-        "global_id": 150,
+        "global_id": 151,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6201,7 +6242,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-5",
-        "global_id": 151,
+        "global_id": 152,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6240,7 +6281,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-6",
-        "global_id": 152,
+        "global_id": 153,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6281,7 +6322,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-7",
-        "global_id": 153,
+        "global_id": 154,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6318,7 +6359,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-8",
-        "global_id": 154,
+        "global_id": 155,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6360,7 +6401,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-9",
-        "global_id": 155,
+        "global_id": 156,
         "shiur_num": 9,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6402,7 +6443,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-10",
-        "global_id": 156,
+        "global_id": 157,
         "shiur_num": 10,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6446,7 +6487,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-11",
-        "global_id": 157,
+        "global_id": 158,
         "shiur_num": 11,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6484,7 +6525,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-12",
-        "global_id": 158,
+        "global_id": 159,
         "shiur_num": 12,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6528,7 +6569,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-13",
-        "global_id": 159,
+        "global_id": 160,
         "shiur_num": 13,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6569,7 +6610,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-14",
-        "global_id": 160,
+        "global_id": 161,
         "shiur_num": 14,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6609,7 +6650,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-15",
-        "global_id": 161,
+        "global_id": 162,
         "shiur_num": 15,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6650,7 +6691,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-hullin-16",
-        "global_id": 162,
+        "global_id": 163,
         "shiur_num": 16,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6685,7 +6726,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-bechorot-1",
-        "global_id": 163,
+        "global_id": 164,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6723,7 +6764,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-bechorot-2",
-        "global_id": 164,
+        "global_id": 165,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6765,7 +6806,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-bechorot-3",
-        "global_id": 165,
+        "global_id": 166,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6811,7 +6852,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-bechorot-4",
-        "global_id": 166,
+        "global_id": 167,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6848,7 +6889,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-1",
-        "global_id": 167,
+        "global_id": 168,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6890,7 +6931,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-2",
-        "global_id": 168,
+        "global_id": 169,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6927,7 +6968,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-3",
-        "global_id": 169,
+        "global_id": 170,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -6965,7 +7006,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-4",
-        "global_id": 170,
+        "global_id": 171,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7005,7 +7046,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-5",
-        "global_id": 171,
+        "global_id": 172,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7045,7 +7086,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-6",
-        "global_id": 172,
+        "global_id": 173,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7083,7 +7124,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-7",
-        "global_id": 173,
+        "global_id": 174,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7123,7 +7164,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-arachin-8",
-        "global_id": 174,
+        "global_id": 175,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7162,7 +7203,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-temurah-1",
-        "global_id": 175,
+        "global_id": 176,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7203,7 +7244,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-temurah-2",
-        "global_id": 176,
+        "global_id": 177,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7242,7 +7283,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-keritot-1",
-        "global_id": 177,
+        "global_id": 178,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7281,7 +7322,7 @@
     },
     {
         "id": "ein-yaakov-seder_kodashim-meilah-1",
-        "global_id": 178,
+        "global_id": 179,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_kodashim",
@@ -7323,7 +7364,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-1",
-        "global_id": 179,
+        "global_id": 180,
         "shiur_num": 1,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7362,7 +7403,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-2",
-        "global_id": 180,
+        "global_id": 181,
         "shiur_num": 2,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7402,7 +7443,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-3",
-        "global_id": 181,
+        "global_id": 182,
         "shiur_num": 3,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7442,7 +7483,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-4",
-        "global_id": 182,
+        "global_id": 183,
         "shiur_num": 4,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7482,7 +7523,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-5",
-        "global_id": 183,
+        "global_id": 184,
         "shiur_num": 5,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7521,7 +7562,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-6",
-        "global_id": 184,
+        "global_id": 185,
         "shiur_num": 6,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7561,7 +7602,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-7",
-        "global_id": 185,
+        "global_id": 186,
         "shiur_num": 7,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7599,7 +7640,7 @@
     },
     {
         "id": "ein-yaakov-seder_toharot-niddah-8",
-        "global_id": 186,
+        "global_id": 187,
         "shiur_num": 8,
         "category": "ein_yaakov",
         "sub_category": "seder_toharot",
@@ -7638,7 +7679,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-001",
-        "global_id": 187,
+        "global_id": 188,
         "shiur_num": 1,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7655,7 +7696,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-002",
-        "global_id": 188,
+        "global_id": 189,
         "shiur_num": 2,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7673,7 +7714,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-003",
-        "global_id": 189,
+        "global_id": 190,
         "shiur_num": 3,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7691,7 +7732,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-004",
-        "global_id": 190,
+        "global_id": 191,
         "shiur_num": 4,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7709,7 +7750,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-005",
-        "global_id": 191,
+        "global_id": 192,
         "shiur_num": 5,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7727,7 +7768,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-006",
-        "global_id": 192,
+        "global_id": 193,
         "shiur_num": 6,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7745,7 +7786,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-007",
-        "global_id": 193,
+        "global_id": 194,
         "shiur_num": 7,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7763,7 +7804,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-008",
-        "global_id": 194,
+        "global_id": 195,
         "shiur_num": 8,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7781,7 +7822,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-009",
-        "global_id": 195,
+        "global_id": 196,
         "shiur_num": 9,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7799,7 +7840,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-010",
-        "global_id": 196,
+        "global_id": 197,
         "shiur_num": 10,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7817,7 +7858,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-011",
-        "global_id": 197,
+        "global_id": 198,
         "shiur_num": 11,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7835,7 +7876,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-012",
-        "global_id": 198,
+        "global_id": 199,
         "shiur_num": 12,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7853,7 +7894,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-013",
-        "global_id": 199,
+        "global_id": 200,
         "shiur_num": 13,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7871,7 +7912,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-014",
-        "global_id": 200,
+        "global_id": 201,
         "shiur_num": 14,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7889,7 +7930,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-015",
-        "global_id": 201,
+        "global_id": 202,
         "shiur_num": 15,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7907,7 +7948,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-016",
-        "global_id": 202,
+        "global_id": 203,
         "shiur_num": 16,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7925,7 +7966,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-017",
-        "global_id": 203,
+        "global_id": 204,
         "shiur_num": 17,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7943,7 +7984,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-018",
-        "global_id": 204,
+        "global_id": 205,
         "shiur_num": 18,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7961,7 +8002,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-019",
-        "global_id": 205,
+        "global_id": 206,
         "shiur_num": 19,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7979,7 +8020,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-020",
-        "global_id": 206,
+        "global_id": 207,
         "shiur_num": 20,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -7997,7 +8038,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-021",
-        "global_id": 207,
+        "global_id": 208,
         "shiur_num": 21,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8015,7 +8056,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-022",
-        "global_id": 208,
+        "global_id": 209,
         "shiur_num": 22,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8033,7 +8074,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-023",
-        "global_id": 209,
+        "global_id": 210,
         "shiur_num": 23,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8051,7 +8092,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-024",
-        "global_id": 210,
+        "global_id": 211,
         "shiur_num": 24,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8069,7 +8110,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-025",
-        "global_id": 211,
+        "global_id": 212,
         "shiur_num": 25,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8087,7 +8128,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-026",
-        "global_id": 212,
+        "global_id": 213,
         "shiur_num": 26,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8105,7 +8146,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-027",
-        "global_id": 213,
+        "global_id": 214,
         "shiur_num": 27,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8123,7 +8164,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-028",
-        "global_id": 214,
+        "global_id": 215,
         "shiur_num": 28,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8141,7 +8182,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-029",
-        "global_id": 215,
+        "global_id": 216,
         "shiur_num": 29,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8159,7 +8200,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-030",
-        "global_id": 216,
+        "global_id": 217,
         "shiur_num": 30,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8177,7 +8218,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-031",
-        "global_id": 217,
+        "global_id": 218,
         "shiur_num": 31,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8195,7 +8236,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-032",
-        "global_id": 218,
+        "global_id": 219,
         "shiur_num": 32,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8213,7 +8254,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-033",
-        "global_id": 219,
+        "global_id": 220,
         "shiur_num": 33,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8231,7 +8272,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-034",
-        "global_id": 220,
+        "global_id": 221,
         "shiur_num": 34,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8249,7 +8290,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-035",
-        "global_id": 221,
+        "global_id": 222,
         "shiur_num": 35,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8267,7 +8308,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-036",
-        "global_id": 222,
+        "global_id": 223,
         "shiur_num": 36,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8285,7 +8326,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-037",
-        "global_id": 223,
+        "global_id": 224,
         "shiur_num": 37,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8303,7 +8344,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-038",
-        "global_id": 224,
+        "global_id": 225,
         "shiur_num": 38,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8321,7 +8362,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-039",
-        "global_id": 225,
+        "global_id": 226,
         "shiur_num": 39,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8339,7 +8380,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-040",
-        "global_id": 226,
+        "global_id": 227,
         "shiur_num": 40,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8357,7 +8398,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-041",
-        "global_id": 227,
+        "global_id": 228,
         "shiur_num": 41,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8375,7 +8416,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-042",
-        "global_id": 228,
+        "global_id": 229,
         "shiur_num": 42,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8393,7 +8434,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-043",
-        "global_id": 229,
+        "global_id": 230,
         "shiur_num": 43,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8411,7 +8452,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-044",
-        "global_id": 230,
+        "global_id": 231,
         "shiur_num": 44,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8429,7 +8470,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-045",
-        "global_id": 231,
+        "global_id": 232,
         "shiur_num": 45,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8447,7 +8488,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-046",
-        "global_id": 232,
+        "global_id": 233,
         "shiur_num": 46,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8465,7 +8506,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-047",
-        "global_id": 233,
+        "global_id": 234,
         "shiur_num": 47,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8483,7 +8524,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-048",
-        "global_id": 234,
+        "global_id": 235,
         "shiur_num": 48,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8501,7 +8542,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-049",
-        "global_id": 235,
+        "global_id": 236,
         "shiur_num": 49,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8519,7 +8560,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-050",
-        "global_id": 236,
+        "global_id": 237,
         "shiur_num": 50,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8537,7 +8578,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-051",
-        "global_id": 237,
+        "global_id": 238,
         "shiur_num": 51,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8555,7 +8596,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-052",
-        "global_id": 238,
+        "global_id": 239,
         "shiur_num": 52,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8573,7 +8614,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-053",
-        "global_id": 239,
+        "global_id": 240,
         "shiur_num": 53,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8591,7 +8632,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-054",
-        "global_id": 240,
+        "global_id": 241,
         "shiur_num": 54,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8609,7 +8650,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-055",
-        "global_id": 241,
+        "global_id": 242,
         "shiur_num": 55,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8627,7 +8668,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-056",
-        "global_id": 242,
+        "global_id": 243,
         "shiur_num": 56,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8645,7 +8686,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-057",
-        "global_id": 243,
+        "global_id": 244,
         "shiur_num": 57,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8663,7 +8704,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-058",
-        "global_id": 244,
+        "global_id": 245,
         "shiur_num": 58,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8681,7 +8722,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-059",
-        "global_id": 245,
+        "global_id": 246,
         "shiur_num": 59,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8699,7 +8740,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-060",
-        "global_id": 246,
+        "global_id": 247,
         "shiur_num": 60,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8717,7 +8758,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-061",
-        "global_id": 247,
+        "global_id": 248,
         "shiur_num": 61,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8734,7 +8775,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-062",
-        "global_id": 248,
+        "global_id": 249,
         "shiur_num": 62,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8751,7 +8792,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-063",
-        "global_id": 249,
+        "global_id": 250,
         "shiur_num": 63,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8768,7 +8809,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-064",
-        "global_id": 250,
+        "global_id": 251,
         "shiur_num": 64,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8785,7 +8826,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-065",
-        "global_id": 251,
+        "global_id": 252,
         "shiur_num": 65,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8802,7 +8843,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-066",
-        "global_id": 252,
+        "global_id": 253,
         "shiur_num": 66,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8819,7 +8860,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-067",
-        "global_id": 253,
+        "global_id": 254,
         "shiur_num": 67,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8836,7 +8877,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-068",
-        "global_id": 254,
+        "global_id": 255,
         "shiur_num": 68,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8853,7 +8894,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-069",
-        "global_id": 255,
+        "global_id": 256,
         "shiur_num": 69,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8870,7 +8911,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-070",
-        "global_id": 256,
+        "global_id": 257,
         "shiur_num": 70,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8887,7 +8928,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-071",
-        "global_id": 257,
+        "global_id": 258,
         "shiur_num": 71,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8904,7 +8945,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-072",
-        "global_id": 258,
+        "global_id": 259,
         "shiur_num": 72,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8921,7 +8962,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-073",
-        "global_id": 259,
+        "global_id": 260,
         "shiur_num": 73,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8938,7 +8979,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-074",
-        "global_id": 260,
+        "global_id": 261,
         "shiur_num": 74,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8955,7 +8996,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-075",
-        "global_id": 261,
+        "global_id": 262,
         "shiur_num": 75,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8972,7 +9013,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-076",
-        "global_id": 262,
+        "global_id": 263,
         "shiur_num": 76,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -8989,7 +9030,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-077",
-        "global_id": 263,
+        "global_id": 264,
         "shiur_num": 77,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -9006,7 +9047,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-078",
-        "global_id": 264,
+        "global_id": 265,
         "shiur_num": 78,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -9023,7 +9064,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-079",
-        "global_id": 265,
+        "global_id": 266,
         "shiur_num": 79,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -9040,7 +9081,7 @@
     },
     {
         "id": "midrash-midrash_rabbah-kohelet_rabbah-080",
-        "global_id": 266,
+        "global_id": 267,
         "shiur_num": 80,
         "category": "midrash",
         "sub_category": "midrash_rabbah",
@@ -9057,7 +9098,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-1",
-        "global_id": 267,
+        "global_id": 268,
         "shiur_num": 1,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9084,7 +9125,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-2",
-        "global_id": 268,
+        "global_id": 269,
         "shiur_num": 2,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9112,7 +9153,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-3",
-        "global_id": 269,
+        "global_id": 270,
         "shiur_num": 3,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9140,7 +9181,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-4",
-        "global_id": 270,
+        "global_id": 271,
         "shiur_num": 4,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9168,7 +9209,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-5",
-        "global_id": 271,
+        "global_id": 272,
         "shiur_num": 5,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9196,7 +9237,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-6",
-        "global_id": 272,
+        "global_id": 273,
         "shiur_num": 6,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9225,7 +9266,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-7",
-        "global_id": 273,
+        "global_id": 274,
         "shiur_num": 7,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9254,7 +9295,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-8",
-        "global_id": 274,
+        "global_id": 275,
         "shiur_num": 8,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9283,7 +9324,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-9",
-        "global_id": 275,
+        "global_id": 276,
         "shiur_num": 9,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9312,7 +9353,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-10",
-        "global_id": 276,
+        "global_id": 277,
         "shiur_num": 10,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9340,7 +9381,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-11",
-        "global_id": 277,
+        "global_id": 278,
         "shiur_num": 11,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9368,7 +9409,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-12",
-        "global_id": 278,
+        "global_id": 279,
         "shiur_num": 12,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9396,7 +9437,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-13",
-        "global_id": 279,
+        "global_id": 280,
         "shiur_num": 13,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9424,7 +9465,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-14",
-        "global_id": 280,
+        "global_id": 281,
         "shiur_num": 14,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9452,7 +9493,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-15",
-        "global_id": 281,
+        "global_id": 282,
         "shiur_num": 15,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9480,7 +9521,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-16",
-        "global_id": 282,
+        "global_id": 283,
         "shiur_num": 16,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9508,7 +9549,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-17",
-        "global_id": 283,
+        "global_id": 284,
         "shiur_num": 17,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9536,7 +9577,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-18",
-        "global_id": 284,
+        "global_id": 285,
         "shiur_num": 18,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9564,7 +9605,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-19",
-        "global_id": 285,
+        "global_id": 286,
         "shiur_num": 19,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9592,7 +9633,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-20",
-        "global_id": 286,
+        "global_id": 287,
         "shiur_num": 20,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9620,7 +9661,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-21",
-        "global_id": 287,
+        "global_id": 288,
         "shiur_num": 21,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9649,7 +9690,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-22",
-        "global_id": 288,
+        "global_id": 289,
         "shiur_num": 22,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9678,7 +9719,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-23",
-        "global_id": 289,
+        "global_id": 290,
         "shiur_num": 23,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9707,7 +9748,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-24",
-        "global_id": 290,
+        "global_id": 291,
         "shiur_num": 24,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9736,7 +9777,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-25",
-        "global_id": 291,
+        "global_id": 292,
         "shiur_num": 25,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9765,7 +9806,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-26",
-        "global_id": 292,
+        "global_id": 293,
         "shiur_num": 26,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9793,7 +9834,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-27",
-        "global_id": 293,
+        "global_id": 294,
         "shiur_num": 27,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9820,7 +9861,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-28",
-        "global_id": 294,
+        "global_id": 295,
         "shiur_num": 28,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9849,7 +9890,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-29",
-        "global_id": 295,
+        "global_id": 296,
         "shiur_num": 29,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9878,7 +9919,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-30",
-        "global_id": 296,
+        "global_id": 297,
         "shiur_num": 30,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9906,7 +9947,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-31",
-        "global_id": 297,
+        "global_id": 298,
         "shiur_num": 31,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9934,7 +9975,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-32",
-        "global_id": 298,
+        "global_id": 299,
         "shiur_num": 32,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9962,7 +10003,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-33",
-        "global_id": 299,
+        "global_id": 300,
         "shiur_num": 33,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -9990,7 +10031,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-34",
-        "global_id": 300,
+        "global_id": 301,
         "shiur_num": 34,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10019,7 +10060,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-35",
-        "global_id": 301,
+        "global_id": 302,
         "shiur_num": 35,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10048,7 +10089,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-36",
-        "global_id": 302,
+        "global_id": 303,
         "shiur_num": 36,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10076,7 +10117,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-37",
-        "global_id": 303,
+        "global_id": 304,
         "shiur_num": 37,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10104,7 +10145,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-38",
-        "global_id": 304,
+        "global_id": 305,
         "shiur_num": 38,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10132,7 +10173,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-39",
-        "global_id": 305,
+        "global_id": 306,
         "shiur_num": 39,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10160,7 +10201,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-40",
-        "global_id": 306,
+        "global_id": 307,
         "shiur_num": 40,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10188,7 +10229,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-41",
-        "global_id": 307,
+        "global_id": 308,
         "shiur_num": 41,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10216,7 +10257,7 @@
     },
     {
         "id": "midrash-tanna_devei_eliyahu-tanna_devei_eliyahu_rabbah-42",
-        "global_id": 308,
+        "global_id": 309,
         "shiur_num": 42,
         "category": "midrash",
         "sub_category": "tanna_devei_eliyahu",
@@ -10244,7 +10285,7 @@
     },
     {
         "id": "tanach-torah-bereshit-1",
-        "global_id": 309,
+        "global_id": 310,
         "shiur_num": 1,
         "category": "tanach",
         "sub_category": "torah",
@@ -10275,7 +10316,7 @@
     },
     {
         "id": "tanach-torah-bereshit-2",
-        "global_id": 310,
+        "global_id": 311,
         "shiur_num": 2,
         "category": "tanach",
         "sub_category": "torah",
@@ -10307,7 +10348,7 @@
     },
     {
         "id": "tanach-torah-bereshit-3",
-        "global_id": 311,
+        "global_id": 312,
         "shiur_num": 3,
         "category": "tanach",
         "sub_category": "torah",
@@ -10340,7 +10381,7 @@
     },
     {
         "id": "tanach-torah-bereshit-4",
-        "global_id": 312,
+        "global_id": 313,
         "shiur_num": 4,
         "category": "tanach",
         "sub_category": "torah",
@@ -10373,7 +10414,7 @@
     },
     {
         "id": "tanach-torah-bereshit-5",
-        "global_id": 313,
+        "global_id": 314,
         "shiur_num": 5,
         "category": "tanach",
         "sub_category": "torah",
@@ -10406,7 +10447,7 @@
     },
     {
         "id": "tanach-torah-bereshit-6",
-        "global_id": 314,
+        "global_id": 315,
         "shiur_num": 6,
         "category": "tanach",
         "sub_category": "torah",
@@ -10440,7 +10481,7 @@
     },
     {
         "id": "tanach-torah-bereshit-7",
-        "global_id": 315,
+        "global_id": 316,
         "shiur_num": 7,
         "category": "tanach",
         "sub_category": "torah",
@@ -10471,7 +10512,7 @@
     },
     {
         "id": "tanach-torah-bereshit-8",
-        "global_id": 316,
+        "global_id": 317,
         "shiur_num": 8,
         "category": "tanach",
         "sub_category": "torah",
@@ -10502,7 +10543,7 @@
     },
     {
         "id": "tanach-torah-bereshit-9",
-        "global_id": 317,
+        "global_id": 318,
         "shiur_num": 9,
         "category": "tanach",
         "sub_category": "torah",
@@ -10534,7 +10575,7 @@
     },
     {
         "id": "tanach-torah-bereshit-10",
-        "global_id": 318,
+        "global_id": 319,
         "shiur_num": 10,
         "category": "tanach",
         "sub_category": "torah",
@@ -10566,7 +10607,7 @@
     },
     {
         "id": "tanach-torah-bereshit-11",
-        "global_id": 319,
+        "global_id": 320,
         "shiur_num": 11,
         "category": "tanach",
         "sub_category": "torah",
@@ -10598,7 +10639,7 @@
     },
     {
         "id": "tanach-torah-bereshit-12",
-        "global_id": 320,
+        "global_id": 321,
         "shiur_num": 12,
         "category": "tanach",
         "sub_category": "torah",
@@ -10633,7 +10674,7 @@
     },
     {
         "id": "tanach-torah-shemot-1",
-        "global_id": 321,
+        "global_id": 322,
         "shiur_num": 1,
         "category": "tanach",
         "sub_category": "torah",
@@ -10666,7 +10707,7 @@
     },
     {
         "id": "tanach-torah-shemot-2",
-        "global_id": 322,
+        "global_id": 323,
         "shiur_num": 2,
         "category": "tanach",
         "sub_category": "torah",
@@ -10697,7 +10738,7 @@
     },
     {
         "id": "tanach-torah-shemot-3",
-        "global_id": 323,
+        "global_id": 324,
         "shiur_num": 3,
         "category": "tanach",
         "sub_category": "torah",
@@ -10730,7 +10771,7 @@
     },
     {
         "id": "tanach-torah-shemot-4",
-        "global_id": 324,
+        "global_id": 325,
         "shiur_num": 4,
         "category": "tanach",
         "sub_category": "torah",
@@ -10762,7 +10803,7 @@
     },
     {
         "id": "tanach-torah-shemot-5",
-        "global_id": 325,
+        "global_id": 326,
         "shiur_num": 5,
         "category": "tanach",
         "sub_category": "torah",
@@ -10794,7 +10835,7 @@
     },
     {
         "id": "tanach-torah-shemot-6",
-        "global_id": 326,
+        "global_id": 327,
         "shiur_num": 6,
         "category": "tanach",
         "sub_category": "torah",
@@ -10825,7 +10866,7 @@
     },
     {
         "id": "tanach-torah-shemot-7",
-        "global_id": 327,
+        "global_id": 328,
         "shiur_num": 7,
         "category": "tanach",
         "sub_category": "torah",
@@ -10857,7 +10898,7 @@
     },
     {
         "id": "tanach-torah-shemot-8",
-        "global_id": 328,
+        "global_id": 329,
         "shiur_num": 8,
         "category": "tanach",
         "sub_category": "torah",
@@ -10890,7 +10931,7 @@
     },
     {
         "id": "tanach-torah-shemot-9",
-        "global_id": 329,
+        "global_id": 330,
         "shiur_num": 9,
         "category": "tanach",
         "sub_category": "torah",
@@ -10925,7 +10966,7 @@
     },
     {
         "id": "tanach-torah-shemot-10",
-        "global_id": 330,
+        "global_id": 331,
         "shiur_num": 10,
         "category": "tanach",
         "sub_category": "torah",
@@ -10956,7 +10997,7 @@
     },
     {
         "id": "tanach-torah-shemot-11",
-        "global_id": 331,
+        "global_id": 332,
         "shiur_num": 11,
         "category": "tanach",
         "sub_category": "torah",
@@ -10987,7 +11028,7 @@
     },
     {
         "id": "tanach-torah-vayikra-1",
-        "global_id": 332,
+        "global_id": 333,
         "shiur_num": 1,
         "category": "tanach",
         "sub_category": "torah",
@@ -11020,7 +11061,7 @@
     },
     {
         "id": "tanach-torah-vayikra-2",
-        "global_id": 333,
+        "global_id": 334,
         "shiur_num": 2,
         "category": "tanach",
         "sub_category": "torah",
@@ -11052,7 +11093,7 @@
     },
     {
         "id": "tanach-torah-vayikra-3",
-        "global_id": 334,
+        "global_id": 335,
         "shiur_num": 3,
         "category": "tanach",
         "sub_category": "torah",
@@ -11084,7 +11125,7 @@
     },
     {
         "id": "tanach-torah-vayikra-4",
-        "global_id": 335,
+        "global_id": 336,
         "shiur_num": 4,
         "category": "tanach",
         "sub_category": "torah",
@@ -11117,7 +11158,7 @@
     },
     {
         "id": "tanach-torah-vayikra-5",
-        "global_id": 336,
+        "global_id": 337,
         "shiur_num": 5,
         "category": "tanach",
         "sub_category": "torah",
@@ -11148,7 +11189,7 @@
     },
     {
         "id": "tanach-torah-vayikra-6",
-        "global_id": 337,
+        "global_id": 338,
         "shiur_num": 6,
         "category": "tanach",
         "sub_category": "torah",
@@ -11183,7 +11224,7 @@
     },
     {
         "id": "tanach-torah-vayikra-7",
-        "global_id": 338,
+        "global_id": 339,
         "shiur_num": 7,
         "category": "tanach",
         "sub_category": "torah",
@@ -11217,7 +11258,7 @@
     },
     {
         "id": "tanach-torah-vayikra-8",
-        "global_id": 339,
+        "global_id": 340,
         "shiur_num": 8,
         "category": "tanach",
         "sub_category": "torah",
@@ -11247,7 +11288,7 @@
     },
     {
         "id": "tanach-torah-vayikra-9",
-        "global_id": 340,
+        "global_id": 341,
         "shiur_num": 9,
         "category": "tanach",
         "sub_category": "torah",
@@ -11280,7 +11321,7 @@
     },
     {
         "id": "tanach-torah-vayikra-10",
-        "global_id": 341,
+        "global_id": 342,
         "shiur_num": 10,
         "category": "tanach",
         "sub_category": "torah",
@@ -11312,7 +11353,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-1",
-        "global_id": 342,
+        "global_id": 343,
         "shiur_num": 1,
         "category": "tanach",
         "sub_category": "torah",
@@ -11344,7 +11385,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-2",
-        "global_id": 343,
+        "global_id": 344,
         "shiur_num": 2,
         "category": "tanach",
         "sub_category": "torah",
@@ -11376,7 +11417,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-3",
-        "global_id": 344,
+        "global_id": 345,
         "shiur_num": 3,
         "category": "tanach",
         "sub_category": "torah",
@@ -11407,7 +11448,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-4",
-        "global_id": 345,
+        "global_id": 346,
         "shiur_num": 4,
         "category": "tanach",
         "sub_category": "torah",
@@ -11440,7 +11481,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-5",
-        "global_id": 346,
+        "global_id": 347,
         "shiur_num": 5,
         "category": "tanach",
         "sub_category": "torah",
@@ -11471,7 +11512,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-6",
-        "global_id": 347,
+        "global_id": 348,
         "shiur_num": 6,
         "category": "tanach",
         "sub_category": "torah",
@@ -11502,7 +11543,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-7",
-        "global_id": 348,
+        "global_id": 349,
         "shiur_num": 7,
         "category": "tanach",
         "sub_category": "torah",
@@ -11534,7 +11575,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-8",
-        "global_id": 349,
+        "global_id": 350,
         "shiur_num": 8,
         "category": "tanach",
         "sub_category": "torah",
@@ -11565,7 +11606,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-9",
-        "global_id": 350,
+        "global_id": 351,
         "shiur_num": 9,
         "category": "tanach",
         "sub_category": "torah",
@@ -11598,7 +11639,7 @@
     },
     {
         "id": "tanach-torah-bamidbar-10",
-        "global_id": 351,
+        "global_id": 352,
         "shiur_num": 10,
         "category": "tanach",
         "sub_category": "torah",
@@ -11631,7 +11672,7 @@
     },
     {
         "id": "tanach-torah-devarim-1",
-        "global_id": 352,
+        "global_id": 353,
         "shiur_num": 1,
         "category": "tanach",
         "sub_category": "torah",
@@ -11663,7 +11704,7 @@
     },
     {
         "id": "tanach-torah-devarim-2",
-        "global_id": 353,
+        "global_id": 354,
         "shiur_num": 2,
         "category": "tanach",
         "sub_category": "torah",
@@ -11697,7 +11738,7 @@
     },
     {
         "id": "tanach-torah-devarim-3",
-        "global_id": 354,
+        "global_id": 355,
         "shiur_num": 3,
         "category": "tanach",
         "sub_category": "torah",
@@ -11732,7 +11773,7 @@
     },
     {
         "id": "tanach-torah-devarim-4",
-        "global_id": 355,
+        "global_id": 356,
         "shiur_num": 4,
         "category": "tanach",
         "sub_category": "torah",
@@ -11763,7 +11804,7 @@
     },
     {
         "id": "tanach-torah-devarim-5",
-        "global_id": 356,
+        "global_id": 357,
         "shiur_num": 5,
         "category": "tanach",
         "sub_category": "torah",
@@ -11796,7 +11837,7 @@
     },
     {
         "id": "tanach-torah-devarim-6",
-        "global_id": 357,
+        "global_id": 358,
         "shiur_num": 6,
         "category": "tanach",
         "sub_category": "torah",
@@ -11830,7 +11871,7 @@
     },
     {
         "id": "tanach-torah-devarim-7",
-        "global_id": 358,
+        "global_id": 359,
         "shiur_num": 7,
         "category": "tanach",
         "sub_category": "torah",
@@ -11863,7 +11904,7 @@
     },
     {
         "id": "tanach-torah-devarim-8",
-        "global_id": 359,
+        "global_id": 360,
         "shiur_num": 8,
         "category": "tanach",
         "sub_category": "torah",
@@ -11894,7 +11935,7 @@
     },
     {
         "id": "tanach-torah-devarim-9",
-        "global_id": 360,
+        "global_id": 361,
         "shiur_num": 9,
         "category": "tanach",
         "sub_category": "torah",
@@ -11926,7 +11967,7 @@
     },
     {
         "id": "tanach-torah-devarim-10",
-        "global_id": 361,
+        "global_id": 362,
         "shiur_num": 10,
         "category": "tanach",
         "sub_category": "torah",
@@ -11957,7 +11998,7 @@
     },
     {
         "id": "tanach-torah-devarim-11",
-        "global_id": 362,
+        "global_id": 363,
         "shiur_num": 11,
         "category": "tanach",
         "sub_category": "torah",
