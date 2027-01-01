@@ -17,6 +17,18 @@
   ],
   "episodes": [
     {
+      "id": "carmei_zion_daf_yomi/recording_20270101_055217",
+      "hebrew_title": "תמורה יב",
+      "english_title": "Temurah 12",
+      "hebrew_sefer": "תמורה",
+      "shiur_num": 12,
+      "length": "34:16",
+      "english_year": 2027,
+      "english_date": "2027-01-01",
+      "audio_url": "https://midrash-aggadah.s3.eu-north-1.amazonaws.com/carmei_zion_daf_yomi/recording_20270101_055217.m4a",
+      "speaker": "זכריה ביננפלד"
+    },
+    {
       "id": "carmei_zion_daf_yomi/2026:12:31-Temurah_11",
       "hebrew_title": "תמורה יא",
       "english_title": "Temurah 11",
